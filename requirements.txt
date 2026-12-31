@@ -1,0 +1,6 @@
+streamlit[auth]>=1.40
+groq
+requests
+python-dotenv
+Pillow
+numpy
